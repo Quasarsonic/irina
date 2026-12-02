@@ -143,7 +143,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="Offerta"
               title="Lezioni di pianoforte nel Canton Ticino"
-              description="Come da annuncio su tutti.ch: lezioni per tutte le età e livelli, con la possibilità di scegliere lingua e modalità."
+              description="Lezioni per tutte le età e livelli, con la possibilità di scegliere lingua e modalità."
             />
             <Card className="border-primary/20 shadow-md">
               <CardHeader>
@@ -159,14 +159,6 @@ export default function HomePage() {
                   <li>✓ Lingue: {site.languages.join(", ")}</li>
                   <li>✓ Modalità: {site.lessonModes.join(" · ")}</li>
                 </ul>
-                <Link
-                  href={site.tuttiListing}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block text-sm font-semibold text-foreground/80 hover:text-foreground hover:underline"
-                >
-                  Vedi l&apos;annuncio su tutti.ch →
-                </Link>
               </CardContent>
             </Card>
           </div>
