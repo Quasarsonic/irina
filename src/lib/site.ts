@@ -15,8 +15,6 @@ export const site = {
   facebook: "https://www.facebook.com/irina.tchermianina?locale=it_IT",
   facebookHandle: "Irina Tchermianina",
   email: "irina.tchermianina@gmail.com",
-  tuttiListing:
-    "https://www.tutti.ch/it/vi/ticino/musica/strumenti/lezioni-di-pianoforte/82716917",
   languages: ["Italiano", "Russo", "Tedesco"] as const,
   lessonModes: ["A domicilio", "Presso la mia sede", "Online"] as const,
   heroBackground: "/irina-piano-2.jpg",
