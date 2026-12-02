@@ -41,7 +41,7 @@ export default function HomePage() {
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,transparent_0%,#f7cbe6/20_70%)]"
             aria-hidden
           />
-          <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[88vh] lg:grid-cols-[1fr_minmax(16rem,22rem)] lg:gap-12 lg:py-28">
+          <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-20 sm:px-6 sm:py-20 lg:min-h-[88vh] lg:grid-cols-[1fr_minmax(16rem,22rem)] lg:gap-12 lg:py-28">
             <div className="max-w-2xl text-foreground">
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground">
                 {hero.eyebrow}
@@ -85,7 +85,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <figure className="mx-auto w-full max-w-[17rem] lg:max-w-none lg:justify-self-end">
+            <figure className="order-first mx-auto w-full max-w-[17rem] lg:order-none lg:max-w-none lg:justify-self-end">
               <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border-2 border-white/35 shadow-[0_20px_50px_-12px_rgba(74,31,48,0.55)] ring-4 ring-white/10">
                 <Image
                   src={site.heroPortrait}
