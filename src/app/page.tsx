@@ -46,9 +46,21 @@ export default function HomePage() {
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground">
                 {hero.eyebrow}
               </p>
-              <h1 className="mt-4 font-heading text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
-                {hero.title}
-              </h1>
+              <div className="mt-4 flex items-center gap-4 sm:gap-6 lg:block">
+                <h1 className="min-w-0 flex-1 font-heading text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
+                  {hero.title}
+                </h1>
+                <div className="relative aspect-[3/4] w-32 shrink-0 overflow-hidden rounded-xl border-2 border-white/35 shadow-[0_14px_32px_-10px_rgba(74,31,48,0.55)] ring-2 ring-white/10 sm:w-44 lg:hidden">
+                  <Image
+                    src={site.heroPortrait}
+                    alt={`${site.name} davanti al pianoforte`}
+                    fill
+                    className="photo-vibrant object-cover object-top"
+                    sizes="(max-width: 640px) 8rem, 11rem"
+                    priority
+                  />
+                </div>
+              </div>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
                 {hero.subtitle}
               </p>
@@ -85,14 +97,14 @@ export default function HomePage() {
               </p>
             </div>
 
-            <figure className="order-first mx-auto w-full max-w-[17rem] lg:order-none lg:max-w-none lg:justify-self-end">
+            <figure className="hidden w-full lg:block lg:justify-self-end">
               <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border-2 border-white/35 shadow-[0_20px_50px_-12px_rgba(74,31,48,0.55)] ring-4 ring-white/10">
                 <Image
                   src={site.heroPortrait}
                   alt={`${site.name} davanti al pianoforte`}
                   fill
                   className="photo-vibrant object-cover object-top"
-                  sizes="(max-width: 1024px) 17rem, 22rem"
+                  sizes="22rem"
                   priority
                 />
               </div>
