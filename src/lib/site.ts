@@ -4,7 +4,7 @@ export const site = {
   tagline: "Insegnante di pianoforte",
   title: "Irina Tchermianina — Lezioni di pianoforte nel Canton Ticino",
   description:
-    "Lezioni di pianoforte per tutte le età e livelli a Robasacco (TI). Laureata in Russia, Italia e Svizzera. Prima lezione di prova gratuita, da 50 CHF.",
+    "Lezioni di pianoforte per tutte le età e tutti i livelli a Robasacco (TI). Laureata in Russia, Italia e Svizzera. Prima lezione di prova gratuita, da 50 CHF.",
   location: "6599 Robasacco, Canton Ticino",
   region: "Ticino, Svizzera",
   priceFrom: "50 CHF",
@@ -73,7 +73,7 @@ export const ageGroups = [
   {
     title: "Ragazzi e adulti",
     text:
-      "Percorsi per tutte le età e livelli, con obiettivi chiari e un approccio specifico per chi desidera iniziare anche da grande.",
+      "Percorsi per tutte le età e tutti i livelli, con obiettivi chiari e un approccio specifico per chi desidera iniziare anche da grande.",
     tone: "from-[#fce8f4] to-[#f0d0e4]",
   },
   {
@@ -132,7 +132,7 @@ export const methodSteps = [
 ] as const;
 
 export const aboutStory = {
-  headline: "A 52 anni si può ancora mettere in gioco?",
+  headline: "A 52 anni ci si può ancora mettere in gioco?",
   subheadline: "Io ce l’ho fatta e ti racconto la mia storia.",
   photo: "/irina-chi-sono.webp",
   photoAlt:
@@ -142,9 +142,9 @@ export const aboutStory = {
     "Ho iniziato i miei studi in Russia, specializzandomi in direzione di coro. Non ho potuto studiare pianoforte. E quando poi l’Unione Sovietica è crollata e il Muro di Berlino è caduto, mi sono trasferita in Europa, come tanti altri in quel periodo.",
     "Per molti anni ho lavorato nel settore della ristorazione. Ma il mio sogno non si è mai spento.",
     "A 47 anni ho preso una decisione importante: rimettermi in gioco e tornare a studiare. È stato un percorso impegnativo, ma la musica è la mia vita. È stata una scelta fatta con tutto il cuore.",
-    "Sono riuscita a entrare in conservatorio nella facoltà di pianoforte e in tre anni ho ottenuto la laurea triennale. Ma il mio desiderio profondo era insegnare, così in Svizzera ho conseguito un ulteriore diploma: il Master in Pedagogia Musicale con la maestra Nora Doallo.",
-    "È stato difficile e la paura era tanta. Come ce l’ho fatta io, potete farcela anche voi. Anche imparare da zero.",
-    "Conosco da vicino le difficoltà che si incontrano quando si studia da grandi e so esattamente come superarle. Io sono un esempio di come il mio metodo e costanza possano aiutarti. E posso essere per te un sostegno come ho avuto io.",
+    "Sono riuscita a entrare in conservatorio, nella classe di pianoforte, e in tre anni ho ottenuto la laurea triennale. Ma il mio desiderio profondo era insegnare, così in Svizzera ho conseguito un ulteriore diploma: il Master in Pedagogia Musicale con la maestra Nora Doallo.",
+    "È stato difficile e la paura era tanta. Come ce l’ho fatta io, potete farcela anche voi. Anche partendo da zero.",
+    "Conosco da vicino le difficoltà che si incontrano quando si studia da grandi e so esattamente come superarle. Io sono un esempio di come metodo e costanza possano aiutarti. E posso essere per te il sostegno che ho avuto io.",
   ],
   closingQuestion: "Vuoi scoprirlo?",
   closingCta: "Seguimi e ti mostro il mio lavoro.",
