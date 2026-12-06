@@ -155,7 +155,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="Offerta"
               title="Lezioni di pianoforte nel Canton Ticino"
-              description="Lezioni per tutte le età e livelli, con la possibilità di scegliere lingua e modalità."
+              description="Lezioni per tutte le età e tutti i livelli, con la possibilità di scegliere lingua e modalità."
             />
             <Card className="border-primary/20 shadow-md">
               <CardHeader>
@@ -260,10 +260,10 @@ export default function HomePage() {
                 Chi sono
               </p>
               <h2 className="mt-3 font-heading text-3xl text-foreground sm:text-4xl">
-                A 52 anni si può ancora mettere in gioco?
+                A 52 anni ci si può ancora mettere in gioco?
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Ho rimetto in gioco i miei sogni a 47 anni. Leggi come sono arrivata
+                Ho rimesso in gioco i miei sogni a 47 anni. Leggi come sono arrivata
                 all’insegnamento del pianoforte e perché posso essere un sostegno anche
                 per chi inizia da grande.
               </p>

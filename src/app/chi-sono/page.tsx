@@ -11,11 +11,11 @@ import { aboutStory, philosophyQuote, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Chi sono — ${site.name}`,
   description:
-    "La storia di Irina: da direzione di coro in Russia al conservatorio a 47 anni, fino alle lezioni di pianoforte in Ticino.",
+    "La storia di Irina: dagli studi di direzione di coro in Russia al conservatorio a 47 anni, fino alle lezioni di pianoforte in Ticino.",
   openGraph: {
     title: `Chi sono — ${site.name}`,
     description:
-      "A 52 anni si può ancora mettere in gioco? Irina racconta il suo percorso verso l’insegnamento del pianoforte.",
+      "A 52 anni ci si può ancora mettere in gioco? Irina racconta il suo percorso verso l’insegnamento del pianoforte.",
     locale: "it_IT",
     type: "website",
     images: [{ url: aboutStory.photo, alt: aboutStory.photoAlt }],
