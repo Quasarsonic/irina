@@ -42,36 +42,38 @@ export default function HomePage() {
             aria-hidden
           />
           <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-20 sm:px-6 sm:py-20 lg:min-h-[88vh] lg:grid-cols-[1fr_minmax(16rem,22rem)] lg:gap-12 lg:py-28">
-            <div className="max-w-2xl text-foreground">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-                {hero.eyebrow}
-              </p>
-              <div className="mt-4 flex items-center gap-4 sm:gap-6 lg:block">
-                <h1 className="min-w-0 flex-1 font-heading text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
-                  {hero.title}
-                </h1>
-                <div className="relative aspect-[3/4] w-32 shrink-0 overflow-hidden rounded-xl border-2 border-white/35 shadow-[0_14px_32px_-10px_rgba(74,31,48,0.55)] ring-2 ring-white/10 sm:w-44 lg:hidden">
-                  <Image
-                    src={site.heroPortrait}
-                    alt={`${site.name} davanti al pianoforte`}
-                    fill
-                    className="photo-vibrant object-cover object-top"
-                    sizes="(max-width: 640px) 8rem, 11rem"
-                    priority
-                  />
+            <div className="relative max-w-2xl text-foreground">
+              <div className="relative">
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute -inset-x-8 -inset-y-7 -z-10 rounded-[2.5rem] bg-[radial-gradient(ellipse_at_22%_48%,rgba(254,248,252,0.94)_0%,rgba(252,232,244,0.72)_52%,transparent_80%)] blur-xl"
+                />
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground [text-shadow:0_0_14px_rgba(254,248,252,0.95)]">
+                  {hero.eyebrow}
+                </p>
+                <div className="mt-4 flex items-center gap-4 sm:gap-6 lg:block">
+                  <h1 className="min-w-0 flex-1 font-heading text-4xl leading-[1.05] [text-shadow:0_0_22px_rgba(254,248,252,0.95),0_1px_1px_rgba(254,248,252,0.8)] sm:text-5xl lg:text-6xl">
+                    {hero.title}
+                  </h1>
+                  <div className="relative aspect-[3/4] w-32 shrink-0 overflow-hidden rounded-xl border-2 border-white/35 shadow-[0_14px_32px_-10px_rgba(74,31,48,0.55)] ring-2 ring-white/10 sm:w-44 lg:hidden">
+                    <Image
+                      src={site.heroPortrait}
+                      alt={`${site.name} davanti al pianoforte`}
+                      fill
+                      className="photo-vibrant object-cover object-top"
+                      sizes="(max-width: 640px) 8rem, 11rem"
+                      priority
+                    />
+                  </div>
                 </div>
+                <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground [text-shadow:0_0_18px_rgba(254,248,252,1),0_0_6px_rgba(254,248,252,0.95)]">
+                  {hero.subtitle}
+                </p>
               </div>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-                {hero.subtitle}
+              <p className="mt-6 inline-flex max-w-full flex-col overflow-hidden rounded-3xl border border-border bg-white/50 text-sm font-semibold text-foreground shadow-sm sm:flex-row sm:rounded-full">
+                <span className="bg-white/90 px-4 py-2">{site.trialLesson}</span>
+                <span className="bg-muted/80 px-4 py-2">Da {site.priceFrom}</span>
               </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <span className="rounded-full border border-border bg-white/90 px-4 py-1.5 text-sm font-semibold text-foreground">
-                  {site.trialLesson}
-                </span>
-                <span className="rounded-full border border-border bg-muted/80 px-4 py-1.5 text-sm font-semibold text-foreground">
-                  Da {site.priceFrom}
-                </span>
-              </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link
                   href="#contatti"
