@@ -10,6 +10,10 @@ export const de = {
       "Irinas Geschichte: vom Chordirigieren in Russland über das Konservatorium mit 47 bis zum Klavierunterricht im Tessin.",
     aboutOg:
       "Kann man mit 52 noch neu anfangen? Irina erzählt, wie sie zum Klavierunterricht gekommen ist.",
+    videoTitle: "Video — Irina Tchermianina",
+    videoDescription:
+      "Videos aus dem Klavierunterricht: Übungen, Klassik und Stücke aus Irinas Repertoire.",
+    videoOg: "Hören Sie Übungen und Stücke aus dem Klavierunterricht.",
     ogLocale: "de_DE",
   },
   header: {
@@ -22,6 +26,7 @@ export const de = {
     nav: [
       { href: "#offerta", label: "Angebot" },
       { href: "#percorsi", label: "Wege" },
+      { href: "/lezioni", label: "Video" },
       { href: "/chi-sono", label: "Über mich" },
       { href: "#contatti", label: "Kontakt" },
     ],
@@ -181,10 +186,17 @@ export const de = {
   footer: {
     quick: "Schnellzugriff",
     offer: "Angebot",
+    video: "Video",
     about: "Über mich",
     contactLink: "Kontakt",
     contacts: "Kontakt",
     region: "Tessin, Schweiz",
+  },
+  video: {
+    eyebrow: "Video",
+    title: "Die Stücke des Unterrichts",
+    description: "Wählen Sie ein Stück und starten Sie das Video.",
+    back: "Zur Startseite",
   },
   about: {
     eyebrow: "Über mich",

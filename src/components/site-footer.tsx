@@ -85,6 +85,11 @@ export function SiteFooter({
               </Link>
             </li>
             <li>
+              <Link href={withLocale(lang, "/lezioni")} className="hover:text-foreground/70">
+                {copy.video}
+              </Link>
+            </li>
+            <li>
               <Link href={withLocale(lang, "/chi-sono")} className="hover:text-foreground/70">
                 {copy.about}
               </Link>

@@ -10,6 +10,10 @@ export const ru = {
       "История Ирины: от дирижирования хором в России до консерватории в 47 лет и уроков фортепиано в Тичино.",
     aboutOg:
       "Можно ли начать заново в 52 года? Ирина рассказывает, как пришла к преподаванию фортепиано.",
+    videoTitle: "Видео — Irina Tchermianina",
+    videoDescription:
+      "Видео уроков фортепиано: упражнения, классика и пьесы из репертуара Ирины.",
+    videoOg: "Слушайте упражнения и пьесы из курса фортепиано.",
     ogLocale: "ru_RU",
   },
   header: {
@@ -22,6 +26,7 @@ export const ru = {
     nav: [
       { href: "#offerta", label: "Предложение" },
       { href: "#percorsi", label: "Направления" },
+      { href: "/lezioni", label: "Видео" },
       { href: "/chi-sono", label: "Обо мне" },
       { href: "#contatti", label: "Контакты" },
     ],
@@ -180,10 +185,17 @@ export const ru = {
   footer: {
     quick: "Быстрые ссылки",
     offer: "Предложение",
+    video: "Видео",
     about: "Обо мне",
     contactLink: "Контакты",
     contacts: "Контакты",
     region: "Тичино, Швейцария",
+  },
+  video: {
+    eyebrow: "Видео",
+    title: "Пьесы курса",
+    description: "Выберите пьесу и включите видео.",
+    back: "На главную",
   },
   about: {
     eyebrow: "Обо мне",

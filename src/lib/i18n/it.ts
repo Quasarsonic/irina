@@ -8,6 +8,10 @@ export const it = {
       "La storia di Irina: dagli studi di direzione di coro in Russia al conservatorio a 47 anni, fino alle lezioni di pianoforte in Ticino.",
     aboutOg:
       "A 52 anni ci si può ancora mettere in gioco? Irina racconta il suo percorso verso l’insegnamento del pianoforte.",
+    videoTitle: "Video — Irina Tchermianina",
+    videoDescription:
+      "Video delle lezioni di pianoforte: esercizi, classici e brani del repertorio di Irina Tchermianina.",
+    videoOg: "Ascolta gli esercizi e i brani del percorso di pianoforte, dal metodo ai classici.",
     ogLocale: "it_IT",
   },
   header: {
@@ -20,6 +24,7 @@ export const it = {
     nav: [
       { href: "#offerta", label: "Offerta" },
       { href: "#percorsi", label: "Percorsi" },
+      { href: "/lezioni", label: "Video" },
       { href: "/chi-sono", label: "Chi sono" },
       { href: "#contatti", label: "Contatti" },
     ],
@@ -180,10 +185,17 @@ export const it = {
   footer: {
     quick: "Link rapidi",
     offer: "Offerta",
+    video: "Video",
     about: "Chi sono",
     contactLink: "Contatti",
     contacts: "Contatti",
     region: "Ticino, Svizzera",
+  },
+  video: {
+    eyebrow: "Video",
+    title: "I brani del percorso",
+    description: "Scegli un brano e avvia il video.",
+    back: "Torna alla home",
   },
   about: {
     eyebrow: "Chi sono",
