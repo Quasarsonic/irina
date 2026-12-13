@@ -29,7 +29,7 @@ export default function LezioniPage() {
             <SectionHeading
               eyebrow="Lezioni"
               title="I brani del percorso"
-              description="Esercizi, classici e pagine di metodo. Scegli un filtro e avvia il video."
+              description="Scegli un brano e avvia il video."
             />
             <div className="mt-10">
               <LessonLibrary />
