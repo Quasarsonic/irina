@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { lessonMediaBase, lessons } from "@/lib/lessons";
 import { cn } from "@/lib/utils";
 
@@ -10,11 +10,20 @@ function mediaUrl(slug: string, ext: "webm" | "webp") {
 
 export function LessonLibrary() {
   const [activeSlug, setActiveSlug] = useState<string>(lessons[0].slug);
+  const playerRef = useRef<HTMLElement>(null);
   const active = lessons.find((lesson) => lesson.slug === activeSlug) ?? lessons[0];
+
+  function selectLesson(slug: string) {
+    setActiveSlug(slug);
+    playerRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 
   return (
     <div>
-      <figure className="overflow-hidden rounded-2xl border border-border/70 bg-card shadow-sm">
+      <figure
+        ref={playerRef}
+        className="scroll-mt-28 overflow-hidden rounded-2xl border border-border/70 bg-card shadow-sm"
+      >
         <video
           key={active.slug}
           controls
@@ -38,7 +47,7 @@ export function LessonLibrary() {
             <li key={lesson.slug}>
               <button
                 type="button"
-                onClick={() => setActiveSlug(lesson.slug)}
+                onClick={() => selectLesson(lesson.slug)}
                 aria-current={selected ? "true" : undefined}
                 className={cn(
                   "w-full overflow-hidden rounded-2xl border bg-card text-left shadow-sm transition-colors",
