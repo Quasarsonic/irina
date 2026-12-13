@@ -25,6 +25,7 @@ export const site = {
 export const navItems = [
   { href: "/#offerta", label: "Offerta" },
   { href: "/#percorsi", label: "Percorsi" },
+  { href: "/lezioni", label: "Lezioni" },
   { href: "/chi-sono", label: "Chi sono" },
   { href: "/#contatti", label: "Contatti" },
 ] as const;

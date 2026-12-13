@@ -25,6 +25,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/lezioni" className="hover:text-foreground/70">
+                Lezioni
+              </Link>
+            </li>
+            <li>
               <Link href="/chi-sono" className="hover:text-foreground/70">
                 Chi sono
               </Link>
