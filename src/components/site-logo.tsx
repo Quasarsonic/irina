@@ -5,18 +5,20 @@ import { cn } from "@/lib/utils";
 
 type SiteLogoProps = {
   className?: string;
+  href?: string;
   priority?: boolean;
   sizes?: string;
 };
 
 export function SiteLogo({
   className,
+  href = "/",
   priority = false,
   sizes = "80px",
 }: SiteLogoProps) {
   return (
     <Link
-      href="/"
+      href={href}
       className="inline-flex shrink-0 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       <Image
