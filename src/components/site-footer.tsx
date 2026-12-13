@@ -2,6 +2,36 @@ import Link from "next/link";
 import { SiteLogo } from "@/components/site-logo";
 import { site } from "@/lib/site";
 
+function InstagramLogo() {
+  return (
+    <svg viewBox="0 0 24 24" className="size-4 shrink-0" aria-hidden>
+      <rect
+        x="3.25"
+        y="3.25"
+        width="17.5"
+        height="17.5"
+        rx="5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+      />
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="1.8" />
+      <circle cx="17.4" cy="6.6" r="1" fill="currentColor" />
+    </svg>
+  );
+}
+
+function FacebookLogo() {
+  return (
+    <svg viewBox="0 0 24 24" className="size-4 shrink-0" aria-hidden>
+      <path
+        fill="currentColor"
+        d="M14.2 8.4V6.9c0-.7.4-.9 1.1-.9H16.8V3.4h-2.2C12.1 3.4 11 4.7 11 6.8v1.6H9.1v2.6H11V20.6h3.2v-9.6h2.2l.3-2.6h-2.5z"
+      />
+    </svg>
+  );
+}
+
 export function SiteFooter() {
   const year = 2026;
 
@@ -11,7 +41,7 @@ export function SiteFooter() {
         <div>
           <SiteLogo sizes="112px" className="h-28 w-28" />
           <p className="mt-4 text-sm text-muted-foreground">
-            Lezioni di pianoforte a {site.location}. {site.trialLesson}, da {site.priceFrom}.
+            Musicgravity by {site.name}
           </p>
         </div>
         <div>
@@ -40,9 +70,12 @@ export function SiteFooter() {
           <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
             Contatti
           </p>
-          <ul className="mt-3 space-y-2 text-sm text-foreground/90">
+          <ul className="mt-3 space-y-2.5 text-sm text-foreground/90">
             <li>
-              <a href={`mailto:${site.email}`} className="hover:text-foreground/70">
+              <a
+                href={`mailto:${site.email}`}
+                className="inline-flex h-5 items-center hover:text-foreground/70"
+              >
                 {site.email}
               </a>
             </li>
@@ -51,8 +84,9 @@ export function SiteFooter() {
                 href={site.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-foreground/70"
+                className="inline-flex h-5 items-center gap-2 hover:text-foreground/70"
               >
+                <InstagramLogo />
                 {site.instagramHandle}
               </Link>
             </li>
@@ -61,8 +95,9 @@ export function SiteFooter() {
                 href={site.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-foreground/70"
+                className="inline-flex h-5 items-center gap-2 hover:text-foreground/70"
               >
+                <FacebookLogo />
                 Facebook
               </Link>
             </li>
