@@ -144,4 +144,8 @@
   .photo-vibrant {
     filter: saturate(1.1) contrast(1.05) brightness(1.03);
   }
+  html[lang="ru"] {
+    --font-sans: var(--font-cyr-sans);
+    --font-heading: var(--font-cyr-heading);
+  }
 }
