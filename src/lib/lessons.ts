@@ -16,10 +16,12 @@ export type Lesson = {
 };
 
 /**
- * Public origin of the lesson videos. Set after the R2 bucket is live.
- * Files are `{slug}.webm` and `{slug}.webp`.
+ * Where the lesson files are served from. Each piece is `{slug}.webm`
+ * (picture and audio) and `{slug}.webp` (still frame). Override with
+ * NEXT_PUBLIC_LESSON_MEDIA_BASE when the files move to R2.
  */
-export const lessonMediaBase = process.env.NEXT_PUBLIC_LESSON_MEDIA_BASE ?? "";
+export const lessonMediaBase =
+  process.env.NEXT_PUBLIC_LESSON_MEDIA_BASE ?? "/media/lezioni";
 
 export const lessons = [
   {
