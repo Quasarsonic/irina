@@ -7,11 +7,11 @@ import { SiteHeader } from "@/components/site-header";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Lezioni — ${site.name}`,
+  title: `Video — ${site.name}`,
   description:
     "Video delle lezioni di pianoforte: esercizi, classici e brani del repertorio di Irina Tchermianina.",
   openGraph: {
-    title: `Lezioni — ${site.name}`,
+    title: `Video — ${site.name}`,
     description:
       "Ascolta gli esercizi e i brani del percorso di pianoforte, dal metodo ai classici.",
     locale: "it_IT",
@@ -27,7 +27,7 @@ export default function LezioniPage() {
         <section className="border-b border-border/60 bg-muted/15 py-16 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <SectionHeading
-              eyebrow="Lezioni"
+              eyebrow="Video"
               title="I brani del percorso"
               description="Scegli un brano e avvia il video."
             />

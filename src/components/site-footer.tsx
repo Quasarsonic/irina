@@ -26,7 +26,7 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/lezioni" className="hover:text-foreground/70">
-                Lezioni
+                Video
               </Link>
             </li>
             <li>
