@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { lessonMediaBase, lessons } from "@/lib/lessons";
 import { cn } from "@/lib/utils";
 
@@ -8,12 +8,40 @@ function mediaUrl(slug: string, ext: "webm" | "webp") {
   return `${lessonMediaBase.replace(/\/$/, "")}/${slug}.${ext}`;
 }
 
+function releaseVideo(video: HTMLVideoElement | null) {
+  if (!video) return;
+  video.pause();
+  video.querySelectorAll("source").forEach((source) => {
+    source.removeAttribute("src");
+  });
+  video.removeAttribute("src");
+  video.load();
+}
+
 export function LessonLibrary() {
   const [activeSlug, setActiveSlug] = useState<string>(lessons[0].slug);
   const playerRef = useRef<HTMLElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
   const active = lessons.find((lesson) => lesson.slug === activeSlug) ?? lessons[0];
 
+  useLayoutEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const source = video.querySelector("source");
+    const src = mediaUrl(active.slug, "webm");
+    if (source && source.getAttribute("src") !== src) {
+      source.setAttribute("src", src);
+      video.load();
+    }
+    return () => {
+      releaseVideo(video);
+    };
+  }, [active.slug]);
+
   function selectLesson(slug: string) {
+    if (slug !== active.slug) {
+      releaseVideo(videoRef.current);
+    }
     setActiveSlug(slug);
     playerRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -26,9 +54,10 @@ export function LessonLibrary() {
       >
         <video
           key={active.slug}
+          ref={videoRef}
           controls
           playsInline
-          preload="metadata"
+          preload="none"
           poster={mediaUrl(active.slug, "webp")}
           className="aspect-video w-full bg-[#3a2430]"
         >
