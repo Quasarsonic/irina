@@ -2,7 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/section-heading";
 import { buttonVariants } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { ContactForm } from "@/components/contact-form";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -358,9 +364,12 @@ export default function HomePage() {
                 </div>
               </dl>
             </div>
-            <Card className="border-border/80 shadow-md">
+            <Card className="border-border/80 shadow-md [--card-spacing:--spacing(6)]">
               <CardHeader>
                 <CardTitle className="font-heading text-2xl font-normal">Scrivimi</CardTitle>
+                <CardDescription>
+                  Nome, email e un breve messaggio. Il testo si apre nel vostro programma di posta.
+                </CardDescription>
               </CardHeader>
               <CardContent>
                 <ContactForm />
